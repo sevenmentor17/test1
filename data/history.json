@@ -3400,5 +3400,24 @@
         "details": "Crawl failed: ConnectionError"
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "checked_at": "2026-12-13T17:25:57.235754+00:00",
+    "pages": 0,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "failed": 1,
+    "duration": 120.28,
+    "changes": [
+      {
+        "type": "failed",
+        "url": "https://sproutandsoil.com/",
+        "field": "Crawl",
+        "priority": "medium",
+        "details": "Crawl failed: ConnectionError"
+      }
+    ]
   }
 ]
