@@ -4320,5 +4320,16 @@
         "details": "New page"
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "checked_at": "2026-12-25T10:13:14.000215+00:00",
+    "pages": 37,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "failed": 0,
+    "duration": 3.24,
+    "changes": []
   }
 ]
